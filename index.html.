@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NECARAL. Especialistas en ventanas de aluminio y PVC, cerramientos y reformas en Zaragoza.">
+  <title>NECARAL | Ventanas y Cerramientos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">NECA<span>RAL</span></a>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <a href="#contacto" class="header-btn">Solicitar presupuesto</a>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <p class="eyebrow">ESPECIALISTAS EN ALUMINIO Y PVC</p>
+    <h1>Transformamos<br>tu hogar con<br><span>calidad y diseño.</span></h1>
+    <p class="hero-text">
+      Ventanas, cerramientos y soluciones a medida
+      para mejorar tu hogar.
+    </p>
+    <a href="#contacto" class="main-btn">PIDE TU PRESUPUESTO →</a>
+  </div>
+</section>
+
+<section class="services" id="servicios">
+  <p class="eyebrow">QUÉ HACEMOS</p>
+  <h2>Soluciones para cada espacio.</h2>
+
+  <div class="service-grid">
+    <article>Ventanas de aluminio y PVC</article>
+    <article>Cerramientos</article>
+    <article>Puertas de acceso</article>
+    <article>Armarios de exterior</article>
+    <article>Toldos y persianas</article>
+    <article>Mosquiteras</article>
+  </div>
+</section>
+
+<section class="about" id="nosotros">
+  <p class="eyebrow">SOBRE NECARAL</p>
+  <h2>Experiencia, compromiso y calidad.</h2>
+  <p>
+    Trabajamos para ofrecer soluciones de aluminio y PVC
+    adaptadas a las necesidades de cada cliente.
+    Cuidamos cada detalle desde el primer contacto
+    hasta la instalación final.
+  </p>
+</section>
+
+<section class="contact" id="contacto">
+  <p class="eyebrow">HABLEMOS DE TU PROYECTO</p>
+  <h2>¿Empezamos a mejorar tu hogar?</h2>
+  <p>Solicita información y presupuesto sin compromiso.</p>
+  <a href="tel:+34637351864" class="main-btn">LLAMAR AL 637 35 18 64</a>
+  <a href="https://wa.me/34637351864" class="whatsapp">CONTACTAR POR WHATSAPP</a>
+</section>
+
+<footer>
+  <a href="#inicio" class="logo">NECA<span>RAL</span></a>
+  <p>© 2026 NECARAL. Todos los derechos reservados.</p>
+  <p>Zaragoza · Aluminio y PVC</p>
+</footer>
+
+</body>
+</html>
